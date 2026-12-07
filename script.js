@@ -9,6 +9,12 @@
 // let h1 = document.getElementsByTagName('h1') // HTMLCollection(4) [h1, h1, h1, h1]
 // console.log(h1); // this is working live instant load ho jata hai 
 
+// for single elements 
+const h1 = document.getElementById('head3')  
+console.log(h1);  // kisi element ko oske id se select karna o/p : returns Object 
+// ye  multiple element select karne ke liya  => jiske class name same ho 
+const hey = document.getElementsByClassName('head2')
+console.log(hey);
 
 // manipulating the Element 
 // hey.textContent = 'manipulating the elements'
