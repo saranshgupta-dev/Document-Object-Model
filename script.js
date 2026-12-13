@@ -1,3 +1,32 @@
+// Changing of HTML 
+// const h1 = document.querySelector('.head2') 
+// // Various ways to change content of a tag 
+// // h1.textContent = 'Saransh Developer'
+// // h1.innerHTML = 'Gupta Ji'
+// // h1.innerText = 'Jai Shree Mahakal'
+// console.log(h1);
+
+// method : 01 long way 
+// let body = document.querySelector('body') // complete body ko single line mai change kiya  
+// body.innerHTML = 'The Power of innerHTML'
+// console.log(body);
+// method : 02 Shortely 
+document.body.innerHTML = 'Byyyyyy HTML Body'
+document.body.textContent = 'This is Handling By me'
+document.body.innerText = 'Third Changes of HTML Body' 
+
+// console.log(document); // pura html show ho raha hai 
+// console.log(document.body); // html ke body ko select kiya 
+// const box = document.querySelector('#box')
+// // box.innerHTML = 'Hey' // pure box mai sirf Hey  ho gya or sab kuch remove ho gya 
+// console.log(box);
+
+// this is universal selector from all tags we select class , id , or tag name 
+// const h1 = document.querySelector("h1") // using tag name
+// const h1 = document.querySelector('#head3') // using id
+// const h1 = document.querySelector('.head5') // using class name 
+// console.log(h1);
+
 // Selection on an Element
 // here manipulating the element here 
 // let hey = document.querySelector('h1') // querySelector only select first tag 
@@ -10,11 +39,11 @@
 // console.log(h1); // this is working live instant load ho jata hai 
 
 // for single elements 
-const h1 = document.getElementById('head3')  
-console.log(h1);  // kisi element ko oske id se select karna o/p : returns Object 
-// ye  multiple element select karne ke liya  => jiske class name same ho 
-const hey = document.getElementsByClassName('head2')
-console.log(hey);
+// const h1 = document.getElementById('head3')  
+// console.log(h1);  // kisi element ko oske id se select karna o/p : returns Object 
+// // ye  multiple element select karne ke liya  => jiske class name same ho 
+// const hey = document.getElementsByClassName('head2')
+// console.log(hey);
 
 // manipulating the Element 
 // hey.textContent = 'manipulating the elements'
