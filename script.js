@@ -6,11 +6,11 @@
 // // h1.innerText = 'Jai Shree Mahakal'
 // console.log(h1);
 
-// method : 01 long way 
+// method : 01 long way : text change 
 // let body = document.querySelector('body') // complete body ko single line mai change kiya  
 // body.innerHTML = 'The Power of innerHTML'
 // console.log(body);
-// method : 02 Shortely 
+// method : 02 Shortely : text change 
 document.body.innerHTML = 'Byyyyyy HTML Body'
 document.body.textContent = 'This is Handling By me'
 document.body.innerText = 'Third Changes of HTML Body' 
