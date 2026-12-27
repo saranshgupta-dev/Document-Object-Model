@@ -1,3 +1,10 @@
+// through javascript div ka color change kiya 
+box.style.backgroundColor = 'yellow'
+box.style.backgroundColor = 'pink'
+box.style.padding = '20px'
+box.style.display = 'flex'
+
+
 // Changing of HTML 
 // const h1 = document.querySelector('.head2') 
 // // Various ways to change content of a tag 
@@ -11,9 +18,9 @@
 // body.innerHTML = 'The Power of innerHTML'
 // console.log(body);
 // method : 02 Shortely : text change 
-document.body.innerHTML = 'Byyyyyy HTML Body'
-document.body.textContent = 'This is Handling By me'
-document.body.innerText = 'Third Changes of HTML Body' 
+// document.body.innerHTML = 'Byyyyyy HTML Body'
+// document.body.textContent = 'This is Handling By me'
+// document.body.innerText = 'Third Changes of HTML Body' 
 
 // console.log(document); // pura html show ho raha hai 
 // console.log(document.body); // html ke body ko select kiya 
