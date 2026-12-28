@@ -1,7 +1,74 @@
-console.log(document.childNodes); // <!DOCTYPE html> , html(complete html)
-console.log(document.body); // complete html body select kar liya
-console.log(document.body.childNodes); // NodeList(6) [text, main, text, comment, text, script]
-console.log(document.body.children); // HTMLCollection(2) [main, script]
+// const div = document.querySelector('#div') // id se element select kiya 
+// div.classList.add('saransh') // ab osko class = 'saransh' de diya
+
+// toggle class 
+// const h1 = document.querySelector('h1')
+// // const toggle = h1.classList.toggle('heading') // only class likha Not ClassName
+// const toggle = h1.classList.toggle('head') // class mai ye word add kardia
+
+// i have to change my class or Replace 
+// const h1 = document.querySelector('h1') 
+// const replaceClass = h1.classList.replace('heading','ChangeHead')
+// console.log(replaceClass);
+// console.log(h1); // yes class name change ho gya
+
+// i have to add new word or existing class name 
+// const h1 = document.querySelector('h1') // first element select kiya
+// const change  = h1.classList.toggle('Okey') // existing class name mai new word add kar dia
+// console.log(change);
+
+// const h1 = document.querySelector('.head') // class name se select kiya 
+// const remove = h1.classList.remove('head') // or class ka name hi remove kar dia 
+// console.log(remove);
+
+// is my h1 has class 
+// const h1 = document.querySelector('.head')  // tag define kiya using it's class name 
+// const isClass = h1.classList.contains('head')
+// console.log(isClass); // output : true
+
+// const h1 = document.querySelectorAll('h1')  // sabhi h1 tags select kiya
+// const isClass = h1[1].classList.contains('head') //jisme [1]index h1 mai check kiya ye class hai ya nhi
+// console.log(isClass); // output : true
+
+// here first h1 ko select kiya 
+// const h1 = document.querySelector('h1') // tag name se 
+// const h1 = document.querySelector('#head1') //  id name se
+// const h1 = document.querySelector('.head') //  class name se
+// h1.textContent = 'Hey I am changed'
+// h1.style.color = 'blue'
+// console.log(h1);
+
+// changing the text of h1 element 
+// const h1 = document.querySelector('h1')
+// const main = document.body.querySelector('main')
+// // styleing apply kiya 
+// main.style.backgroundColor = 'green'
+// h1.style.color = 'yellow'
+// h1.style.fontSize = '50px'
+// h1.style.fontFamily = 'cursive'
+
+// console.log(body.innerText);
+// console.log(body.innerHTML);
+// console.log(body.textContent);
+
+// text or content print kiya 
+// console.log(body.innerHTML); // complete Body : HTML elements ke sath content deta hai 
+// console.log(body.textContent); // sirf text deta hai same as HTML
+// console.log(body.innerText); // text deta hai but format karke 
+
+// h1.textContent = 'manipulating or changing the content of specific tag '
+// h1.innerHTML = 'this content change with <b>innerHTML</b>'
+// h1.innerHTML = 'changes text <i>i am italic</i>'
+// h1.innerText = 'this changes through <i>innerText</i>'
+
+// const main = document.body.querySelector('main')
+// console.log(main.childNodes);
+// console.log(main.children);
+
+// console.log(document.childNodes); // <!DOCTYPE html> , html(complete html)
+// console.log(document.body); // complete html body select kar liya
+// console.log(document.body.childNodes); // NodeList(6) [text, main, text, comment, text, script]
+// console.log(document.body.children); // HTMLCollection(2) [main, script]
 // console.log(document);
 // console.log('hello');
 
