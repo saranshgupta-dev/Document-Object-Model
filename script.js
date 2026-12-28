@@ -1,9 +1,17 @@
-// through javascript div ka color change kiya 
-box.style.backgroundColor = 'yellow'
-box.style.backgroundColor = 'pink'
-box.style.padding = '20px'
-box.style.display = 'flex'
+console.log(document.childNodes); // <!DOCTYPE html> , html(complete html)
+console.log(document.body); // complete html body select kar liya
+console.log(document.body.childNodes); // NodeList(6) [text, main, text, comment, text, script]
+console.log(document.body.children); // HTMLCollection(2) [main, script]
+// console.log(document);
+// console.log('hello');
 
+// through javascript div ka color change kiya 
+// box.style.backgroundColor = 'yellow'
+// box.style.backgroundColor = 'pink'
+// box.style.padding = '20px'
+// box.style.display = 'flex'
+// box.style.alignItems = 'center'
+// box.style.gap = '160px'
 
 // Changing of HTML 
 // const h1 = document.querySelector('.head2') 
