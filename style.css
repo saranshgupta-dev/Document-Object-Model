@@ -1,4 +1,4 @@
-*{
+/* *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -6,24 +6,33 @@
 html,body{
      height: 100%;
      width: 100%;
-     /* background-color: black; */
+     /* background-color: black; 
 }
-main{
+/* main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
     height: 100%;
     width: 100%;
     background-color: #333;
-}
+} */
 /* div ki style set ki */
-.bulb{
+/* .bulb{
     height: 500px;
     width: 500px;
     border-radius: 50%;
     border: 4px solid white;
 }
 button{
-    padding: 10px 30px;
-    color: white;
-    background-color: blue;
+    padding: 20px 40px;
+    color: black;
+    background-color: white;
     border-radius: 20px;
-    border: none
+    border: none;
+    font-size: 25px;
 }
+.lightUp{
+ background-color: yellow;
+} */ 

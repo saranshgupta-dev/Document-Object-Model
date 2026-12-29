@@ -1,3 +1,75 @@
+// creating , inserting and removing elements from DOM  
+
+
+// input.value(property current state) vs input.getAttribute('value')
+// const inpu = document.querySelector('input')
+// const btn = document.querySelector('button')
+
+// // agar mujhe HTML input element ki value chahiye in Console so use EventListeners
+// btn.addEventListener('click',()=>{
+//     // inpu.value mai live wala text ata hai 
+//     console.log(inpu.value); // return text of input written in value 
+//     // it return value attribute mai stored text bas ata hai 
+//     console.log(inpu.getAttribute('value')); // return text of input written in value 
+// })
+
+// (Custom attribute ese bana sakte)with data * name - less usefull in modern development
+// const userCard = document.querySelector('#user_card')
+// console.log(userCard.getAttribute('data-user-id')); // output : 123
+// // dataset is single keyword
+// userCard.dataset.userId = '456' // attribute ki value change kar di yaha par
+// console.log(userCard.getAttribute('data-user-id')); // output : 456
+
+// const h3 = document.querySelector('#S123')
+// h3.setAttribute('data-Chupa','tu-lege')
+
+// mujhe pata karna hai ki mere h3 mai kitne attributes relaye karte hai 
+// const h3 = document.querySelector('#S123')
+// //  let response = h3.getAttribute('class')
+// h3.setAttribute('width','200px')
+// h3.setAttribute('id','h301')
+// console.log(h3.getAttribute('width')); // yes output : 200px 
+// h3.setAttribute('class','c4')
+// h3.removeAttribute('class') // yaha class attribute ko directely remove kardia
+// console.log(h3.hasAttribute('width')); // true 
+// console.log(h3.hasAttribute('class')); // false kyoki class attribute remove kar dia
+// console.log(response);
+
+// attributes and properties 
+// - setAttribute, getAttribute, removeAttribute, hasAttribute
+// with data * name 
+// input.value(property current state) vs input.getAttribute('value')
+
+// Method : 02 Creating Bulb 
+// const bulb = document.querySelector('.bulb')
+// const btn = document.querySelector('button')
+
+// btn.addEventListener('click',()=>{
+//     // bulb.classList.add('lightUp')  // add sirf add karta hai class ko
+//     if(bulb.classList.toggle('lightUp')){
+//       btn.textContent = 'OFF'
+//     }else{
+//         btn.textContent = 'ON'
+//     }  
+// })
+
+// Method : 01 Creating Bulb 
+// const Bulb = document.querySelector('.bulb') //yaha bulb select kiya
+// const btn = document.querySelector('button')
+
+// let flag = true
+// btn.addEventListener('click',()=>{
+//     if(flag){
+//         Bulb.style.backgroundColor = 'yellow'
+//         btn.textContent = 'OFF'
+//         flag = false
+//     }else{
+//         Bulb.style.backgroundColor = 'transparent'
+//         btn.textContent = 'ON'
+//         flag = true
+//     }
+// })
+
 // const div = document.querySelector('#div') // id se element select kiya 
 // div.classList.add('saransh') // ab osko class = 'saransh' de diya
 
