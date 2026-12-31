@@ -1,5 +1,57 @@
-// creating , inserting and removing elements from DOM  
+const main = document.querySelector('main')
+// 3box create karna hai main ke andar we have style already hai 
+const box1 = document.createElement('div')
+const box2 = document.createElement('div')
+const box3 = document.createElement('div')
+box1.textContent = 'BOX1'
+box2.textContent = 'BOX2'
+box3.textContent = 'BOX3'
 
+box1.classList.add('box')
+box2.classList.add('box')
+box3.classList.add('box')
+main.append(box1,box2)
+// main.prepend(box3) // using prepend box3(blue) sabse pehle insert ho jayega
+// main.before(box2) // box2(yellow) main element ke pehle a gya
+// box1.before(box2) // box2 ko box1 ke pehle add kiya 
+// box2.after(box1) // yaha box2 sabse pehle or box2 ke bad box1 a jayega 
+// main.replaceChild(box3,box1) //Old API : box1  ki place mai box3 a gya
+// main.replaceWith(box3,box2,box1) // main ko remove karke oske place mai ye box3 box2 box1 de dega same size mai
+// box1.replaceWith(box3) // box1 ki place mai box3 a jayega 
+// main.replaceChild(box3,box2) // (box3(stable rahega), box2(remove ho jayega))
+// main.replaceChild(box2,box3) // box2(stable rahega) , box3(remove ho jayega)
+// parent.replaceChild(newChild, oldChild);
+main.appendChild(box3) // ye parent ke end child mai add karta hai 
+main.appendChild(box2)// yes box2 last mai a gya like parent ka end child ban gya  
+
+box2.style.backgroundColor = 'yellow'
+box3.style.backgroundColor = 'blue'
+
+// insertBefore : select , color change , change places
+// const box1 = document.querySelector('.box1')
+// const box2 = document.querySelector('.box2')
+// const box3 = document.querySelector('.box3')
+
+// box2.style.backgroundColor = 'yellow'
+// box3.style.backgroundColor = 'blue'
+
+// Pehle Red , Yellow , blue tha 
+// main.insertBefore(box2,box1) // ab Yellow , Red , blue ho gya
+// main.insertBefore(box3,box1) // Now Yellow , blue , Red 
+
+// creating , inserting and removing elements from DOM  
+// insertion => appendChild() & append()
+// const main = document.querySelector('main')
+// Element create kiya 
+// let create = document.createElement('footer')
+// let span = document.createElement('span')
+// let div = document.createElement('div')
+// span.innerHTML = 'Hey This is <i>ME</i>' // use innerHTMl when you want to use element 
+// // Problem : two Element  ek sath add nhi ho rahe DOM mai
+// // main.appendChild(create,span) // main ke last mai add kiya in DOM 
+// // Solution : esliye use append() to add two element in DOM 
+// main.append(span,create,div) // work same add element in DOM(append is new keyword)
+// main.removeChild(create) // yaha footer element remove kar dia
 
 // input.value(property current state) vs input.getAttribute('value')
 // const inpu = document.querySelector('input')
