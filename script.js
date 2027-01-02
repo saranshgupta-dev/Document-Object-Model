@@ -11,6 +11,7 @@ box1.classList.add('box')
 box2.classList.add('box')
 box3.classList.add('box')
 main.append(box1,box2)
+// it's nothing today 02 january code pushing By Me Saransh Gupta 
 // main.prepend(box3) // using prepend box3(blue) sabse pehle insert ho jayega
 // main.before(box2) // box2(yellow) main element ke pehle a gya
 // box1.before(box2) // box2 ko box1 ke pehle add kiya 
